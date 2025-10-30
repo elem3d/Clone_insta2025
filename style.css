@@ -1,0 +1,148 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #fafafa;
+}
+
+main{
+    display: flex;
+    justify-content: flex-end;
+    align-items: start;
+    margin: 100px;
+}
+
+#bannerContainer{
+    display: flexbox;
+    align-items: center;
+    height: 650px;
+}
+
+#bannerContainer img{
+    height: 600px;
+}
+
+#mainContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+#formContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid;
+    border-width: 1px;
+    border-radius: 5px;
+    padding: 2%;
+    width: 300px;
+    height: 500px;
+}
+
+#formBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#logoinsta {
+    width: 250px;
+    margin: 5%;
+}
+
+#loginForm input {
+    display: block;
+    font-size: 12px;
+    background-color: #fafafa;
+    border: 1px solid #bdbdbd;
+    width: 268px;
+    margin: 5px auto;
+    padding: 10px;
+}
+
+.separador{
+    position: relative;
+}
+
+.linha {
+    border-top: 1px solid #bdbdbd;
+    width: 256px;
+    margin: 25px auto 35px;
+}
+
+.separador span{
+    position: absolute;
+    color: #bdbdbd;
+    text-transform: uppercase;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+#facebookLogin {
+    margin-bottom: 25px;
+}
+
+#facebookLogin a {
+    text-decoration: none;
+    color: #385185;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+#facebookLogin img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+#facebookLogin span {
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 1px;
+}
+
+#esqueceuSenha {
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+#esqueceuSenha a {
+    text-decoration: none;
+    color: #373799;
+}
+
+#cadastroContainer {
+    background-color: #ffffff;
+    border: 1px solid #bdbdbd;
+    width: 350px;
+    margin-top: 10px;
+    padding: 25px;
+}
+
+#cadastroContainer p {
+    font-size: 14px;
+    color: #262626;
+}
+
+#cadastroContainer a {
+    color: #4e95f6;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#getAppContainer {
+    text-align: center;
+    width: 350px;
+}
+

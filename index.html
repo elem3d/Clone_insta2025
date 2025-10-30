@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <div id="bannerContainer">
+            <img src="./img/banner1.png" alt="Crie uma conta no instagram">
+        </div>
+        <div id="mainContainer">
+            <div id="formContainer">
+                <div id="formBox">
+                    <img id="logoinsta" src="./img/logo_instagram.png" alt="logo do instagram">
+                    <form id="loginForm" action="userdata.php" method="post">
+                        <input type="text" name="username" id="username" placeholder="Nome de usuário">
+                        <input type="password" name="senha" id="senha" placeholder="Senha">
+                        <input type="submit" value="Entrar">
+                    </form>
+                    <div class="separador">
+                        <div class="linha">
+                            <span>OU</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div id="facebookLogin">
+                            <a href="#"><img src="./img/logo_facebook.svg" alt="logo facebook"><span>Entrar com o Facebook</span></a>
+                        </div>
+                        <div id="esqueceuSenha">
+                            <a href="#">Esqueci minha Senha</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="cadastroContainer">
+               <p>Não tem uma conta? <a href="#">Cadastre-se</a> </p>    
+            </div>
+
+            <div id="getAppContainer">
+                <p>Obtenha o Aplicativo</p>
+                <a href="#"><img src="./img/apple_btn.png" alt="AppleStore"></a>
+                <a href="#"><img src="./img/gplay_btn.png" alt="Playstore"></a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="#">Meta</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Carreiras</a></li>
+                <li><a href="#">Ajuda</a></li>
+                <li><a href="#">API</a></li>
+                <li><a href="#">Privacidade</a></li>
+                <li><a href="#">Termos</a></li>
+                <li><a href="#">Localização</a></li>
+                <li><a href="#">Instagram Lite</a></li>
+                <li><a href="#">Threads</a></li>
+                <li><a href="#">Carregamento de contas e não usuários</a></li>
+                <li><a href="#">Meta Verified</a></li>
+            </ul>
+        </nav>
+        <p id="copyright">Português (Brasil) &copy; 2025 Instagram from Meta</p>
+    </footer>
+</body>
+</html>
